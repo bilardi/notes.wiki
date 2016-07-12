@@ -24,35 +24,41 @@ Follow Markdown edit mode.
     }
 
 ### Horizontal rules
+
 hyphens
+
 ---
+
 asterisks
+
 ***
+
 underscores
+
 ___
 
 ## Span Elements
 ### Links
 To create an inline link, create a set of parentheses immediately after the brackets and write your URL within the parentheses. (e.g., [GitHub](https://github.com/)). Relative paths are allowed in inline links.
-    [GitHub](https://github.com/)
+    \[GitHub\]\(https://github.com/\)
 
 To create a reference link, use two sets of square brackets. [[my internal link|internal-ref]] will link to the internal reference internal-ref.
-    [[my internal link|internal-ref]]
+    \[\[my internal link\|internal-ref\]\]
 
 ### Emphasis
 *italic* or **bold**?
 
 ### Code
-To create inline spans of code, simply wrap the code in backticks (`). Markdown will turn `myFunction` into myFunction.
+To create inline spans of code, simply wrap the code in backticks (\`). Markdown will turn `myFunction` into myFunction.
 
 ### Images
 if you want to link to an image at https://github.com/unicorn.png with the alternate text My Unicorn, you would write ![My Unicorn](https://github.com/unicorn.png)
-    ![My Unicorn](https://github.com/unicorn.png)
+    \!\[My Unicorn\]\(https://github.com/unicorn.png\)
 
 ## Miscellaneous
 ### Automatic Links
 It s easily produced by writing <https://github.com/>.
-    <https://github.com/>
+    \<https://github.com/\>
 
 ### Escaping
 To display special characters, use backslash \
